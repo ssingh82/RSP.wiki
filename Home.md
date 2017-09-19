@@ -8,5 +8,4 @@ d) USB cam
 
 Using the above mentioned, packages and with the move_base Package in ROS I developed a pipeline for the path planning of multi self- balancing robots Edumips which can find their path from given location to desired location avoiding the obstacles and the other robots in the environment. 
 
-Link for the video: 
-Link for the report: 
+Link for the video: https://drive.google.com/open?id=0B8cnf5a4CLP_REozbzFMMHkxM1U
